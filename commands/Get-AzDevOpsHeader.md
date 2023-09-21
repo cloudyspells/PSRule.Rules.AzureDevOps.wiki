@@ -1,7 +1,7 @@
 # Get-AzDevOpsHeader
 
 ## SYNOPSIS
-{{ Fill in the Synopsis }}
+Function to create Azure DevOps Rest API header from PAT
 
 ## SYNTAX
 
@@ -10,21 +10,19 @@ Get-AzDevOpsHeader [[-PAT] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-{{ Fill in the Description }}
+Function to create Azure DevOps Rest API header from PAT
 
 ## EXAMPLES
 
-### Example 1
-```powershell
-PS C:\> {{ Add example code here }}
+### EXAMPLE 1
 ```
-
-{{ Add example description here }}
+$header = Get-AzDevOpsHeader -PAT $PAT
+```
 
 ## PARAMETERS
 
 ### -PAT
-{{ Fill PAT Description }}
+Personal Access Token (PAT) for Azure DevOps
 
 ```yaml
 Type: String
@@ -32,7 +30,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -43,10 +41,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
-### None
 ## OUTPUTS
 
-### System.Object
 ## NOTES
 
 ## RELATED LINKS
