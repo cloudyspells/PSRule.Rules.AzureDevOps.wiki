@@ -6,8 +6,8 @@ Get GitHub Advanced Security (GHAS) data for a repository
 ## SYNTAX
 
 ```
-Get-AzDevOpsRepositoryGhas [[-PAT] <String>] [[-Organization] <String>] [[-Project] <String>]
- [[-ProjectId] <String>] [[-RepositoryId] <String>] [<CommonParameters>]
+Get-AzDevOpsRepositoryGhas [[-PAT] <String>] [[-Organization] <String>] [[-ProjectId] <String>]
+ [[-RepositoryId] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -52,8 +52,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Project
-Project name for Azure DevOps
+### -ProjectId
+Project ID for Azure DevOps
 
 ```yaml
 Type: String
@@ -62,21 +62,6 @@ Aliases:
 
 Required: False
 Position: 3
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -ProjectId
-{{ Fill ProjectId Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -91,7 +76,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -104,6 +89,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## OUTPUTS
 
+### System.Object
 ## NOTES
 
 ## RELATED LINKS
