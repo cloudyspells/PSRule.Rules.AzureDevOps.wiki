@@ -1,7 +1,7 @@
 # Export-AzDevOpsPipelines
 
 ## SYNOPSIS
-Export all the pipelines to a separate JSON file per pipeline
+{{ Fill in the Synopsis }}
 
 ## SYNTAX
 
@@ -11,19 +11,21 @@ Export-AzDevOpsPipelines [[-PAT] <String>] [[-Organization] <String>] [[-Project
 ```
 
 ## DESCRIPTION
-Export all the pipelines to a separate JSON file per pipeline
+{{ Fill in the Description }}
 
 ## EXAMPLES
 
-### EXAMPLE 1
+### Example 1
+```powershell
+PS C:\> {{ Add example code here }}
 ```
-Export-AzDevOpsPipelines -PAT $PAT -Organization $Organization -Project $Project -OutputPath $OutputPath
-```
+
+{{ Add example description here }}
 
 ## PARAMETERS
 
-### -PAT
-Personal Access Token (PAT) for Azure DevOps
+### -Organization
+{{ Fill Organization Description }}
 
 ```yaml
 Type: String
@@ -37,23 +39,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -Organization
-Organization name for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 2
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Project
-Project name for Azure DevOps
+### -OutputPath
+{{ Fill OutputPath Description }}
 
 ```yaml
 Type: String
@@ -67,8 +54,8 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -OutputPath
-Output path for JSON files
+### -PAT
+{{ Fill PAT Description }}
 
 ```yaml
 Type: String
@@ -76,7 +63,22 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: 0
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Project
+{{ Fill Project Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -87,8 +89,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## INPUTS
 
+### None
 ## OUTPUTS
 
+### System.Object
 ## NOTES
 
 ## RELATED LINKS
