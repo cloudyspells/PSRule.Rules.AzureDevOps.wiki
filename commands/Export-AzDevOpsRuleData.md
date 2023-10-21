@@ -6,8 +6,8 @@ Run all JSON export functions for Azure DevOps for analysis by PSRule
 ## SYNTAX
 
 ```
-Export-AzDevOpsRuleData [[-PAT] <String>] [[-Organization] <String>] [[-Project] <String>]
- [[-OutputPath] <String>] [<CommonParameters>]
+Export-AzDevOpsRuleData -PAT <String> [-TokenType <String>] -Organization <String> -Project <String>
+ -OutputPath <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,9 +30,24 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 1
+Required: True
+Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TokenType
+Token type for Azure DevOps (FullAccess, FineGrained, ReadOnly)
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: FullAccess
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -45,8 +60,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 2
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -60,8 +75,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 3
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -75,8 +90,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 4
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

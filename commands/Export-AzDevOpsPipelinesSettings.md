@@ -6,8 +6,8 @@ Export the projects's pipelines settings from Azure DevOps to a JSON file
 ## SYNTAX
 
 ```
-Export-AzDevOpsPipelinesSettings [[-PAT] <String>] [[-Organization] <String>] [[-Project] <String>]
- [[-OutputPath] <String>] [<CommonParameters>]
+Export-AzDevOpsPipelinesSettings -PAT <String> [-TokenType <String>] -Organization <String> -Project <String>
+ -OutputPath <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,9 +30,24 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 1
+Required: True
+Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TokenType
+Token Type for Azure DevOps, can be FullAccess, FineGrained or ReadOnly
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: FullAccess
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -45,8 +60,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 2
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -60,8 +75,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 3
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -75,8 +90,8 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
-Position: 4
+Required: True
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

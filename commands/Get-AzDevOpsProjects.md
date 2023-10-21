@@ -6,7 +6,7 @@ Get all Azure DevOps projects for an organization
 ## SYNTAX
 
 ```
-Get-AzDevOpsProjects [[-PAT] <String>] [[-Organization] <String>] [<CommonParameters>]
+Get-AzDevOpsProjects [-PAT <String>] [-TokenType <String>] [-Organization <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,8 +30,23 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TokenType
+{{ Fill TokenType Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: FullAccess
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -45,7 +60,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

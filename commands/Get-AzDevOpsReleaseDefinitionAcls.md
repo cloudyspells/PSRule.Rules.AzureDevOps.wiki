@@ -6,8 +6,8 @@ Gets the release definition ACLs for a given release definition.
 ## SYNTAX
 
 ```
-Get-AzDevOpsReleaseDefinitionAcls [-Organization] <String> [-ProjectId] <String> [-ReleaseDefinitionId] <Int32>
- [-PAT] <String> [[-Folder] <String>] [<CommonParameters>]
+Get-AzDevOpsReleaseDefinitionAcls -PAT <String> [-TokenType <String>] -Organization <String>
+ -ProjectId <String> -ReleaseDefinitionId <Int32> [-Folder <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -22,6 +22,36 @@ Get-AzDevOpsReleaseDefinitionAcls -Organization 'contoso' -ProjectId '12345678-1
 
 ## PARAMETERS
 
+### -PAT
+A personal access token (PAT) used to authenticate with Azure DevOps.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TokenType
+Token Type for Azure DevOps, can be FullAccess, FineGrained or ReadOnly
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: FullAccess
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Organization
 The name of the Azure DevOps organization.
 
@@ -31,7 +61,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -46,7 +76,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -61,23 +91,8 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 3
+Position: Named
 Default value: 0
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -PAT
-A personal access token (PAT) used to authenticate with Azure DevOps.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 4
-Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -91,7 +106,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

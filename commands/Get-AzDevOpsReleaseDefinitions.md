@@ -6,7 +6,7 @@ Get all release definitions in the current project.
 ## SYNTAX
 
 ```
-Get-AzDevOpsReleaseDefinitions [-Organization] <String> [-Project] <String> [-PAT] <String>
+Get-AzDevOpsReleaseDefinitions -PAT <String> [-TokenType <String>] -Organization <String> -Project <String>
  [<CommonParameters>]
 ```
 
@@ -22,6 +22,36 @@ Get-AzDevOpsReleaseDefinitions -Organization 'contoso' -Project 'myproject' -PAT
 
 ## PARAMETERS
 
+### -PAT
+A personal access token (PAT) used to authenticate with Azure DevOps.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TokenType
+Token Type for Azure DevOps, can be FullAccess, FineGrained or ReadOnly
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: FullAccess
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
 ### -Organization
 The name of the Azure DevOps organization.
 
@@ -31,7 +61,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -46,22 +76,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -PAT
-A personal access token (PAT) used to authenticate with Azure DevOps.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
