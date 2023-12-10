@@ -6,8 +6,7 @@ Get all Checks for service connections from Azure DevOps project
 ## SYNTAX
 
 ```
-Get-AzDevOpsServiceConnectionChecks -PAT <String> [-TokenType <String>] -Organization <String>
- -Project <String> -ServiceConnectionId <String> [<CommonParameters>]
+Get-AzDevOpsServiceConnectionChecks [-Project] <String> [-ServiceConnectionId] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,55 +16,10 @@ Get all Checks for service connections from Azure DevOps project using Azure Dev
 
 ### EXAMPLE 1
 ```
-Get-AzDevOpsServiceConnectionChecks -PAT $PAT -Organization $Organization -Project $Project -ServiceConnectionId $ServiceConnectionId
+Get-AzDevOpsServiceConnectionChecks -Project $Project -ServiceConnectionId $ServiceConnectionId
 ```
 
 ## PARAMETERS
-
-### -PAT
-Personal Access Token (PAT) for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-Token type for Azure DevOps (FullAccess, FineGrained, ReadOnly)
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: FullAccess
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Organization
-Organization name for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Project
 Project name for Azure DevOps
@@ -76,7 +30,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -91,7 +45,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

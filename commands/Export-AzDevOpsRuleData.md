@@ -6,8 +6,7 @@ Run all JSON export functions for Azure DevOps for analysis by PSRule
 ## SYNTAX
 
 ```
-Export-AzDevOpsRuleData -PAT <String> [-TokenType <String>] -Organization <String> -Project <String>
- -OutputPath <String> [<CommonParameters>]
+Export-AzDevOpsRuleData [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,55 +16,10 @@ Run all JSON export functions for Azure DevOps using Azure DevOps Rest API and t
 
 ### EXAMPLE 1
 ```
-Export-AzDevOpsRuleData -PAT $PAT -Organization $Organization -Project $Project -OutputPath $OutputPath
+Export-AzDevOpsRuleData -Project $Project -OutputPath $OutputPath
 ```
 
 ## PARAMETERS
-
-### -PAT
-Personal Access Token (PAT) for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-Token type for Azure DevOps (FullAccess, FineGrained, ReadOnly)
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: FullAccess
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Organization
-Organization name for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Project
 Project name for Azure DevOps
@@ -76,7 +30,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -91,7 +45,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

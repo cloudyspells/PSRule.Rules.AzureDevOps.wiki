@@ -6,8 +6,7 @@ Get and export all Azure DevOps repos in a project with default, main and master
 ## SYNTAX
 
 ```
-Export-AzDevOpsReposAndBranchPolicies -PAT <String> [-TokenType <String>] -Organization <String>
- -Project <String> -OutputPath <String> [<CommonParameters>]
+Export-AzDevOpsReposAndBranchPolicies [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,55 +16,10 @@ Get and export all Azure DevOps repos in a project with default, main and master
 
 ### EXAMPLE 1
 ```
-Export-AzDevOpsReposAndBranchPolicies -PAT $PAT -Organization $Organization -Project $Project -OutputPath $OutputPath
+Export-AzDevOpsReposAndBranchPolicies -Project $Project -OutputPath $OutputPath
 ```
 
 ## PARAMETERS
-
-### -PAT
-Personal Access Token (PAT) for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-Token Type for Azure DevOps, can be FullAccess, FineGrained or ReadOnly
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: FullAccess
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Organization
-Organization name for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Project
 Project name for Azure DevOps
@@ -76,7 +30,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -91,7 +45,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

@@ -6,8 +6,7 @@ Export variable groups to JSON files.
 ## SYNTAX
 
 ```
-Export-AzDevOpsVariableGroups -Organization <String> -Project <String> -PAT <String> [-TokenType <String>]
- -OutputPath <String> [<CommonParameters>]
+Export-AzDevOpsVariableGroups [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,25 +16,10 @@ Export Azure DevOps variable groups for a project to JSON files.
 
 ### EXAMPLE 1
 ```
-Export-AzDevOpsVariableGroups -Organization 'myorganization' -Project 'myproject' -PAT $myPAT -OutputPath 'C:\temp'
+Export-AzDevOpsVariableGroups -Project 'myproject' -OutputPath 'C:\temp'
 ```
 
 ## PARAMETERS
-
-### -Organization
-The name of the Azure DevOps organization.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Project
 The name of the Azure DevOps project.
@@ -46,38 +30,8 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -PAT
-A personal access token (PAT) used to authenticate with Azure DevOps.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-{{ Fill TokenType Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: FullAccess
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -91,7 +45,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

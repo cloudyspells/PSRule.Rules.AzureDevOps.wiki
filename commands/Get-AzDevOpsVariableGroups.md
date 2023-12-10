@@ -6,8 +6,7 @@ Get all variable groups for a project from Azure DevOps.
 ## SYNTAX
 
 ```
-Get-AzDevOpsVariableGroups -Organization <String> -Project <String> -PAT <String> [-TokenType <String>]
- [<CommonParameters>]
+Get-AzDevOpsVariableGroups [-Project] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,25 +16,10 @@ Get all variable groups for a project from Azure DevOps using the REST API.
 
 ### EXAMPLE 1
 ```
-Get-AzDevOpsVariableGroups -Organization 'myorganization' -Project 'myproject' -PAT $myPAT
+Get-AzDevOpsVariableGroups -Project 'myproject'
 ```
 
 ## PARAMETERS
-
-### -Organization
-The name of the Azure DevOps organization.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Project
 The name of the Azure DevOps project.
@@ -46,38 +30,8 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -PAT
-A personal access token (PAT) used to authenticate with Azure DevOps.
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-Token type for Azure DevOps (FullAccess, FineGrained, ReadOnly)
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: FullAccess
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

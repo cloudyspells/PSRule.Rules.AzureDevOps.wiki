@@ -6,8 +6,7 @@ Check the existance of a file in an Azure DevOps repo
 ## SYNTAX
 
 ```
-Test-AzDevOpsFileExists -PAT <String> [-TokenType <String>] -Organization <String> -Project <String>
- -Repository <String> -Path <String> [<CommonParameters>]
+Test-AzDevOpsFileExists [-Project] <String> [-Repository] <String> [-Path] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,55 +16,10 @@ Check the existance of a file in an Azure DevOps repo using Azure DevOps Rest AP
 
 ### EXAMPLE 1
 ```
-Test-AzDevOpsFileExists -PAT $PAT -Organization $Organization -Project $Project -Repository $Repository -Path $Path
+Test-AzDevOpsFileExists -Project $Project -Repository $Repository -Path $Path
 ```
 
 ## PARAMETERS
-
-### -PAT
-Personal Access Token (PAT) for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-Token Type for Azure DevOps, can be FullAccess, FineGrained or ReadOnly
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: FullAccess
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Organization
-Organization name for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Project
 Project name for Azure DevOps
@@ -76,7 +30,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -91,7 +45,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 2
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -106,7 +60,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

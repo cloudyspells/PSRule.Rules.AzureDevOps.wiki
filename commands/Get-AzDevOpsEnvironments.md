@@ -6,8 +6,7 @@ Get all Azure Pipelines environments from Azure DevOps project
 ## SYNTAX
 
 ```
-Get-AzDevOpsEnvironments -PAT <String> [-TokenType <String>] -Organization <String> -Project <String>
- [<CommonParameters>]
+Get-AzDevOpsEnvironments [-Project] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,55 +16,10 @@ Get all Azure Pipelines environments named from Azure DevOps project using Azure
 
 ### EXAMPLE 1
 ```
-Get-AzDevOpsEnvironments -PAT $PAT -Organization $Organization -Project $Project
+Get-AzDevOpsEnvironments -Project $Project
 ```
 
 ## PARAMETERS
-
-### -PAT
-Personal Access Token (PAT) for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-Token Type for Azure DevOps, can be FullAccess, FineGrained or ReadOnly
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: Named
-Default value: FullAccess
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -Organization
-Organization name for Azure DevOps
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
 
 ### -Project
 Project name for Azure DevOps
@@ -76,7 +30,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

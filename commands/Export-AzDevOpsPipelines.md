@@ -6,8 +6,7 @@
 ## SYNTAX
 
 ```
-Export-AzDevOpsPipelines -PAT <String> [-TokenType <String>] -Organization <String> -Project <String>
- -OutputPath <String> [<CommonParameters>]
+Export-AzDevOpsPipelines [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,21 +23,6 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
-### -Organization
-{{ Fill Organization Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -OutputPath
 {{ Fill OutputPath Description }}
 
@@ -48,22 +32,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -PAT
-{{ Fill PAT Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -78,23 +47,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
-### -TokenType
-{{ Fill TokenType Description }}
-
-```yaml
-Type: String
-Parameter Sets: (All)
-Aliases:
-Accepted values: FullAccess, FineGrained, ReadOnly
-
-Required: False
-Position: Named
+Position: 0
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
