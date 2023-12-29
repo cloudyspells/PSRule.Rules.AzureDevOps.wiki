@@ -5,8 +5,14 @@ Get and export all Azure DevOps repos in a project with default, main and master
 
 ## SYNTAX
 
+### JsonFile
 ```
-Export-AzDevOpsReposAndBranchPolicies [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
+Export-AzDevOpsReposAndBranchPolicies -Project <String> [-OutputPath <String>] [<CommonParameters>]
+```
+
+### PassThru
+```
+Export-AzDevOpsReposAndBranchPolicies -Project <String> [-PassThru] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,7 +36,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -41,12 +47,27 @@ Output path for JSON file
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: JsonFile
 Aliases:
 
-Required: True
-Position: 2
+Required: False
+Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PassThru
+Return the exported repos as objects to the pipeline instead of writing to a file
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: PassThru
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

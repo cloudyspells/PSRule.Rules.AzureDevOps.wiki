@@ -5,8 +5,14 @@ Run all JSON export functions for Azure DevOps for analysis by PSRule
 
 ## SYNTAX
 
+### JsonFile
 ```
-Export-AzDevOpsRuleData [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
+Export-AzDevOpsRuleData -Project <String> [-OutputPath <String>] [<CommonParameters>]
+```
+
+### PassThru
+```
+Export-AzDevOpsRuleData -Project <String> [-PassThru] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,7 +36,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -41,12 +47,27 @@ Output path for JSON files
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: JsonFile
 Aliases:
 
-Required: True
-Position: 2
+Required: False
+Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PassThru
+Return the exported project as objects to the pipeline instead of writing to a file
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: PassThru
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

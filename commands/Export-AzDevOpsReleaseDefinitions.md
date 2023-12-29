@@ -5,8 +5,14 @@ Get all release definitions in the current project and export them to a JSON fil
 
 ## SYNTAX
 
+### JsonFile
 ```
-Export-AzDevOpsReleaseDefinitions [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
+Export-AzDevOpsReleaseDefinitions -Project <String> [-OutputPath <String>] [<CommonParameters>]
+```
+
+### PassThru
+```
+Export-AzDevOpsReleaseDefinitions -Project <String> [-PassThru] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,7 +36,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -41,12 +47,27 @@ The path to the directory where the JSON files will be exported.
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: JsonFile
 Aliases:
 
-Required: True
-Position: 2
+Required: False
+Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PassThru
+If set, the function will return the release definitions as objects instead of writing them to a file.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: PassThru
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

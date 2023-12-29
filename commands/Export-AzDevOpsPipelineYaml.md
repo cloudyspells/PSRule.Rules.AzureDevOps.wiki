@@ -5,9 +5,16 @@
 
 ## SYNTAX
 
+### YamlFile
 ```
-Export-AzDevOpsPipelineYaml [-Project] <String> [-PipelineId] <String> [-PipelineName] <String>
- [-OutputPath] <String> [<CommonParameters>]
+Export-AzDevOpsPipelineYaml -Project <String> -PipelineId <String> -PipelineName <String>
+ [-OutputPath <String>] [<CommonParameters>]
+```
+
+### PassThru
+```
+Export-AzDevOpsPipelineYaml -Project <String> -PipelineId <String> -PipelineName <String> [-PassThru]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -29,11 +36,26 @@ PS C:\> {{ Add example code here }}
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: YamlFile
 Aliases:
 
-Required: True
-Position: 3
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PassThru
+{{ Fill PassThru Description }}
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: PassThru
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -48,7 +70,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -63,7 +85,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 2
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -78,7 +100,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

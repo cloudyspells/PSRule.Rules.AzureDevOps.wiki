@@ -5,8 +5,14 @@ Export all Azure Pipelines environments to JSON files with their checks as neste
 
 ## SYNTAX
 
+### JsonFile
 ```
-Export-AzDevOpsEnvironmentChecks [-Project] <String> [-OutputPath] <String> [<CommonParameters>]
+Export-AzDevOpsEnvironmentChecks -Project <String> [-OutputPath <String>] [<CommonParameters>]
+```
+
+### PassThru
+```
+Export-AzDevOpsEnvironmentChecks -Project <String> [-PassThru] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,23 +36,38 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 1
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -OutputPath
-{{ Fill OutputPath Description }}
+Path to output JSON files
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: JsonFile
 Aliases:
 
-Required: True
-Position: 2
+Required: False
+Position: Named
 Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PassThru
+Return the exported environments as objects to the pipeline instead of writing to a file
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: PassThru
+Aliases:
+
+Required: False
+Position: Named
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
