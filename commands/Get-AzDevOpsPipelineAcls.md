@@ -6,7 +6,7 @@ Get Azure DevOps pipeline ACLs
 ## SYNTAX
 
 ```
-Get-AzDevOpsPipelineAcls [-ProjectId] <String> [-PipelineId] <String> [<CommonParameters>]
+Get-AzDevOpsPipelineAcls [-ProjectId] <String> [-PipelineId] <String> [[-Folder] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -46,6 +46,21 @@ Aliases:
 
 Required: True
 Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Folder
+{{ Fill Folder Description }}
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

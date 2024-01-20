@@ -52,7 +52,7 @@ Accept wildcard characters: False
 ```
 
 ### -Path
-Path to file in repo
+Path to file in repository
 
 ```yaml
 Type: String
