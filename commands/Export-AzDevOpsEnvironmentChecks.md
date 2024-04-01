@@ -7,12 +7,14 @@ Export all Azure Pipelines environments to JSON files with their checks as neste
 
 ### JsonFile
 ```
-Export-AzDevOpsEnvironmentChecks -Project <String> [-OutputPath <String>] [<CommonParameters>]
+Export-AzDevOpsEnvironmentChecks -Project <String> [-OutputPath <String>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### PassThru
 ```
-Export-AzDevOpsEnvironmentChecks -Project <String> [-PassThru] [<CommonParameters>]
+Export-AzDevOpsEnvironmentChecks -Project <String> [-PassThru] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -68,6 +70,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

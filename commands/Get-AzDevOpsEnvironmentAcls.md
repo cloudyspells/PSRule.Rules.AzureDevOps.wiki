@@ -6,7 +6,8 @@ Get all Azure Pipelines environment ACLs from Azure DevOps project
 ## SYNTAX
 
 ```
-Get-AzDevOpsEnvironmentAcls [-ProjectId] <String> [-EnvironmentId] <String> [<CommonParameters>]
+Get-AzDevOpsEnvironmentAcls [-ProjectId] <String> [-EnvironmentId] <String>
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -46,6 +47,21 @@ Aliases:
 
 Required: True
 Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

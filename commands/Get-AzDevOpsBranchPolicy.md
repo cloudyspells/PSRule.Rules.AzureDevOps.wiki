@@ -6,7 +6,8 @@ Get Azure DevOps branch policy for a branch in a repo
 ## SYNTAX
 
 ```
-Get-AzDevOpsBranchPolicy [-Project] <String> [-Repository] <String> [-Branch] <String> [<CommonParameters>]
+Get-AzDevOpsBranchPolicy [-Project] <String> [-Repository] <String> [-Branch] <String>
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -62,6 +63,21 @@ Aliases:
 
 Required: True
 Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

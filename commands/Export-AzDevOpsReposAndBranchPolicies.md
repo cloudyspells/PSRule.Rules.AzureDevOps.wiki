@@ -7,12 +7,14 @@ Get and export all Azure DevOps repos in a project with default, main and master
 
 ### JsonFile
 ```
-Export-AzDevOpsReposAndBranchPolicies -Project <String> [-OutputPath <String>] [<CommonParameters>]
+Export-AzDevOpsReposAndBranchPolicies -Project <String> [-OutputPath <String>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### PassThru
 ```
-Export-AzDevOpsReposAndBranchPolicies -Project <String> [-PassThru] [<CommonParameters>]
+Export-AzDevOpsReposAndBranchPolicies -Project <String> [-PassThru] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -68,6 +70,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

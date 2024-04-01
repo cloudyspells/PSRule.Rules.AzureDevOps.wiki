@@ -6,7 +6,8 @@ Check the existance of a file in an Azure DevOps repo
 ## SYNTAX
 
 ```
-Test-AzDevOpsFileExists [-Project] <String> [-Repository] <String> [-Path] <String> [<CommonParameters>]
+Test-AzDevOpsFileExists [-Project] <String> [-Repository] <String> [-Path] <String>
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -61,6 +62,21 @@ Aliases:
 
 Required: True
 Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

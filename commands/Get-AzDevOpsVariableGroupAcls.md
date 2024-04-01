@@ -6,7 +6,8 @@ Get Acls for a variable group from Azure DevOps.
 ## SYNTAX
 
 ```
-Get-AzDevOpsVariableGroupAcls [-ProjectId] <String> [-VariableGroupId] <String> [<CommonParameters>]
+Get-AzDevOpsVariableGroupAcls [-ProjectId] <String> [-VariableGroupId] <String>
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -46,6 +47,21 @@ Aliases:
 
 Required: True
 Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

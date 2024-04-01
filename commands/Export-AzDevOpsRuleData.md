@@ -7,12 +7,13 @@ Run all JSON export functions for Azure DevOps for analysis by PSRule
 
 ### JsonFile
 ```
-Export-AzDevOpsRuleData -Project <String> [-OutputPath <String>] [<CommonParameters>]
+Export-AzDevOpsRuleData -Project <String> [-OutputPath <String>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### PassThru
 ```
-Export-AzDevOpsRuleData -Project <String> [-PassThru] [<CommonParameters>]
+Export-AzDevOpsRuleData -Project <String> [-PassThru] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -68,6 +69,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

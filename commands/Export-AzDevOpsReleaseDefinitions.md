@@ -7,12 +7,14 @@ Get all release definitions in the current project and export them to a JSON fil
 
 ### JsonFile
 ```
-Export-AzDevOpsReleaseDefinitions -Project <String> [-OutputPath <String>] [<CommonParameters>]
+Export-AzDevOpsReleaseDefinitions -Project <String> [-OutputPath <String>] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ### PassThru
 ```
-Export-AzDevOpsReleaseDefinitions -Project <String> [-PassThru] [<CommonParameters>]
+Export-AzDevOpsReleaseDefinitions -Project <String> [-PassThru] [-ProgressAction <ActionPreference>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -68,6 +70,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

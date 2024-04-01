@@ -8,13 +8,13 @@ Connect to Azure DevOps for a session using a Service Principal, Managed Identit
 ### PAT
 ```
 Connect-AzDevOps -Organization <String> [-PAT <String>] [-AuthType <String>] [-TokenType <String>]
- [<CommonParameters>]
+ [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ### ServicePrincipal
 ```
 Connect-AzDevOps -Organization <String> -ClientId <String> -ClientSecret <String> -TenantId <String>
- [-AuthType <String>] [-TokenType <String>] [<CommonParameters>]
+ [-AuthType <String>] [-TokenType <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -145,6 +145,21 @@ Aliases:
 Required: False
 Position: Named
 Default value: FullAccess
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+{{ Fill ProgressAction Description }}
+
+```yaml
+Type: ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
